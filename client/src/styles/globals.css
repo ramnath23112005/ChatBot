@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f0f1f5;
+  --color-bg-tertiary: #e0e2e8;
+  --color-text-primary: #1e1f26;
+  --color-text-secondary: #606885;
+  --color-border: #c4c8d4;
+}
+
+.dark {
+  --color-bg-primary: #1e1f26;
+  --color-bg-secondary: #131318;
+  --color-bg-tertiary: #313440;
+  --color-text-primary: #f0f1f5;
+  --color-text-secondary: #a0a6b8;
+  --color-border: #3c4156;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 3px;
+}
+
+.message-input:empty::before {
+  content: attr(data-placeholder);
+  color: var(--color-text-secondary);
+}

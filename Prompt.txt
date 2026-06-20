@@ -1,0 +1,55 @@
+Build something closer to Discord + Slack.
+
+Master Prompt
+
+Build a real-time communication platform using React, TypeScript, Node.js, Socket.IO, MongoDB, Redis, and WebRTC.
+
+Features:
+
+Authentication
+Google login
+Direct messaging
+Group chat
+Channels
+Typing indicators
+Read receipts
+Online/offline presence
+Message reactions
+File sharing
+Image sharing
+Voice notes
+Push notifications
+Video calls using WebRTC
+Voice calls
+Message search
+Message editing
+Message deletion
+Pinned messages
+User blocking
+Moderation tools
+Dark/light mode
+
+Technical requirements:
+
+Socket.IO
+Redis pub/sub
+JWT authentication
+Scalable architecture
+Docker support
+Unit testing
+Performance optimization
+Production deployment
+
+Generate:
+
+System design diagram
+Database design
+Backend architecture
+Frontend architecture
+API documentation
+Deployment workflow
+Resume Impact
+
+Looks like:
+
+Developed real-time communication platform supporting messaging, notifications and WebRTC video calling.
